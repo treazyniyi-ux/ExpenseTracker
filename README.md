@@ -3,7 +3,7 @@
 
 ## Student Information
 - **Name:** Treasure Joseph
-- **Matriculation Number:** [Insert your matric number]
+- **Matriculation Number:** [U23SE1003]
 - **Personalized Number (N):** 1003
 
 ## Project Description
